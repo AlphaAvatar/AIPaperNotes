@@ -3,7 +3,7 @@ export default {
   'base-model': 'Base Model',
   compression: 'Compression',
   dataset: 'Dataset',
-  decoding: 'Sequence Decoding',
+  decoding: 'Decoding',
   'long-sequence': 'Long Sequence',
   prompt: 'Prompt',
   survey: 'Survey',
