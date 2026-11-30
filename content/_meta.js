@@ -10,12 +10,16 @@ export default {
       pagination: false
     }
   },
+  agent: {
+    title: 'Agent',
+    type: 'page'
+  },
   architecture: {
     title: 'Architecture',
     type: 'page'
   },
   embedding: {
-    title: 'Embeddin Model',
+    title: 'Embedding Model',
     type: 'page'
   },
   infrastructure: {

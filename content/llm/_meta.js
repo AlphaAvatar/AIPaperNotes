@@ -1,6 +1,5 @@
 export default {
   index: 'Overview',
-  agent: 'Agent',
   'base-model': 'Base Model',
   compression: 'Compression',
   dataset: 'Dataset',
