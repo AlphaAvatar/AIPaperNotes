@@ -1,4 +1,4 @@
-# RetireOPD: Self-Retiring On-Policy Distillation for Agentic Reinforcement Learning翻译
+# RetireOPD: Self-Retiring On-Policy Distillation for Agentic Reinforcement Learning
 
 论文链接：https://arxiv.org/pdf/2609.20784
 

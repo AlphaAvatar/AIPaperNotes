@@ -1,4 +1,4 @@
-# Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models翻译
+# Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models
 
 论文链接：https://arxiv.org/pdf/2601.18734
 
