@@ -1,5 +1,6 @@
 export default {
   index: 'Overview',
+  'Benchmark': 'Benchmark',
   'Code Agent': 'Code Agent',
   'Deep Research': 'Deep Research',
   Memory: 'Memory',
