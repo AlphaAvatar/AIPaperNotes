@@ -80,7 +80,7 @@
 
 ```math
 \mathbf{\hat x}_{l}=n_2(\mathbf{\hat x}_{l-1}+Attn(n_1(\mathbf{\hat x}_{l-1})))
-``
+```
 
 ```math
 \mathbf{x}_{l}=n_4(\mathbf{\hat x}_{l}+MLP(n_3(\mathbf{\hat x}_{l})))
@@ -117,7 +117,7 @@
 
 ```math
 r\sim\mathcal P(e^{\tau})+1,\tag{2}
-```math
+```
 
 给定正态分布 $\mathcal N$ 和泊松分布 $\mathcal P$，参见图 3。该分布最常采样小于 $\bar r$ 的值，但它包含一个厚尾，其中偶尔会出现需要进行更多迭代的事件。
 
