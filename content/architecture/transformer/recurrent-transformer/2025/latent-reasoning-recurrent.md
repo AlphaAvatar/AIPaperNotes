@@ -58,7 +58,7 @@
 \begin{array}{cc}
 \mathbf{e}=P(\mathbf{x})\\
 \mathbf{s}_0\sim\mathcal N(\mathbf{0},σ^2I_{n·h})\\
-\mathbf{s}_i=R(\mathbf{e},\mathbf{e}_{i-1})\quad for\quad i\in\{1,...,r\}\\
+\mathbf{s}_i=R(\mathbf{e},\mathbf{s}_{i-1})\quad for\quad i\in\{1,...,r\}\\
 \mathbf{p}=C(\mathbf{s}_r),
 \end{array}
 ```
