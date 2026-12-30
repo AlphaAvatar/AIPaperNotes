@@ -214,7 +214,7 @@ Gated DeltaNet-2 通过 Gated Delta Rule-2 将两个决策分开。
 \qquad
 \mathbf{A}=(\mathbf{I}+\mathbf{T})^{-1}.
 \tag{21}
-```math
+```
 
 WY 辅助矩阵为
 
